@@ -1,1 +1,0 @@
-$ cd /root/copilot-worktrees/kidney-care-guideline && gh api --method POST -H 'Accept: application/vnd.github+json' repos/asifdialysis-stack/kidney-care-guideline/pages -f build_type=workflow
